@@ -1,32 +1,34 @@
 
-- download this code using the download zip button on the first page 
+* download this code using the download zip button on the first page 
 [https://github.com/badzz/rx5808-pro-diversity/archive/master.zip](https://github.com/badzz/rx5808-pro-diversity/archive/master.zip)
 
-- unzip in a folder 
+* unzip in a folder 
 eg : c:\project
 you should get a folder called C:\project\rx5808-pro-diversity\libraries
 
-- download https://github.com/badzz/Adafruit_SH1106 zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
+* download https://github.com/badzz/Adafruit_SH1106 zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
  
-- download https://github.com/adafruit/Adafruit-GFX-Library zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
+* download https://github.com/adafruit/Adafruit-GFX-Library zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
 
-Check : you should get the following files in the following folders
-C:\project\rx5808-pro-diversity\src\libraries\Adafruit_SH1106\Adafruit_SH1106.cpp
-C:\project\rx5808-pro-diversity\src\libraries\Adafruit-GFX-Library\Adafruit_GFX.cpp
+Check : you should get the following files in the following folders  
 
-- download arduino GUI from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+`C:\project\rx5808-pro-diversity\src\libraries\Adafruit_SH1106\Adafruit_SH1106.cpp`  
+
+`C:\project\rx5808-pro-diversity\src\libraries\Adafruit-GFX-Library\Adafruit_GFX.cpp`
+
+* download arduino GUI from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 eg:  [https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip](https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip)
 
 
-- start arduino GUI and go in File->Preferences
+* start arduino GUI and go in File->Preferences
 change sketchbook location to C:\project\rx5808-pro-diversity\src
 and check the box "compilation" in "Show verbose output during" 
 
-- go in File -> sketchbook and select RX5808-pro-diversity
+* go in File -> sketchbook and select RX5808-pro-diversity
 
-- go in Tools->Board and select "Arduino Pro or Pro Mini"
+* go in Tools->Board and select "Arduino Pro or Pro Mini"
 
-- go in Sketch -> Verify/Compile 
+* go in Sketch -> Verify/Compile 
 
 in the bottom window, you should see where to find the .hex file to upload
 

@@ -19,10 +19,11 @@ Check : you should get the following files in the following folders
 * download arduino GUI from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 eg:  [https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip](https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip)
 
-
 * start arduino GUI and go in File->Preferences
 change sketchbook location to C:\project\rx5808-pro-diversity\src
-and check the box "compilation" in "Show verbose output during" 
+and check the box "compilation" in "Show verbose output during"  
+
+![img](https://raw.githubusercontent.com/wiki/badzz/rx5808-pro-diversity/img/arduino%20prefs.png)
 
 * go in File -> sketchbook and select RX5808-pro-diversity
 

@@ -1,20 +1,26 @@
 
 * download this code using the download zip button on the first page 
-[https://github.com/badzz/rx5808-pro-diversity/archive/master.zip](https://github.com/badzz/rx5808-pro-diversity/archive/master.zip)
+[https://github.com/sheaivey/rx5808-pro-diversity/archive/master.zip](https://github.com/sheaivey/rx5808-pro-diversity/archive/master.zip)
 
 * unzip in a folder 
 eg : c:\project
 you should get a folder called C:\project\rx5808-pro-diversity\libraries
 
-* download https://github.com/badzz/Adafruit_SH1106 zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
+* download https://github.com/adafruit/Adafruit_SSD1306 zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
+
+* If you have a SH1106 board , download https://github.com/badzz/Adafruit_SH1106 zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
  
 * download https://github.com/adafruit/Adafruit-GFX-Library zip file and unzip in the C:\project\rx5808-pro-diversity\libraries folder
 
 Check : you should get the following files in the following folders  
 
-`C:\project\rx5808-pro-diversity\src\libraries\Adafruit_SH1106\Adafruit_SH1106.cpp`  
+
+`C:\project\rx5808-pro-diversity\src\libraries\Adafruit_SSD1306\Adafruit_SSD3106.cpp`
 
 `C:\project\rx5808-pro-diversity\src\libraries\Adafruit-GFX-Library\Adafruit_GFX.cpp`
+
+If you have a SH1106 board  
+`C:\project\rx5808-pro-diversity\src\libraries\Adafruit_SH1106\Adafruit_SH1106.cpp`
 
 * download arduino GUI from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 eg:  [https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip](https://www.arduino.cc/download_handler.php?f=/arduino-1.6.9-windows.zip)
@@ -28,6 +34,9 @@ and check the box "compilation" in "Show verbose output during"
 * go in File -> sketchbook and select RX5808-pro-diversity
 
 * go in Tools->Board and select "Arduino Pro or Pro Mini"
+
+* If you have a SH1106 board, go in settings.h and uncomment the line (by removing the first two characters // )
+`//#define SH1106`
 
 * go in Sketch -> Verify/Compile 
 

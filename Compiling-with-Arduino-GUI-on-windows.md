@@ -35,7 +35,8 @@ and check the box "compilation" in "Show verbose output during"
 
 * go in Tools->Board and select "Arduino Pro or Pro Mini"
 
-* If you have a SH1106 board, go in settings.h and uncomment the line (by removing the first two characters // )
+* If you have a SH1106 board, go in settings.h and uncomment the line (by removing the first two characters // )  
+
 `//#define SH1106`
 
 * go in Sketch -> Verify/Compile 
